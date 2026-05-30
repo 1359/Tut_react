@@ -9,7 +9,6 @@ function App() {
   const [history, setHistory] = useState([]);
   function addToHistory(entry) {
     setHistory([...history, entry]);
-    console.log(history);
   }
   return (
     <div style={{ backgroundColor: isDark ? "#000" : "#fff" }}>
